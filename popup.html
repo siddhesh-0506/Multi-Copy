@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { width: 300px; margin: 12px; font: 13px system-ui, sans-serif; }
+  label, .row { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
+  ol { max-height: 260px; overflow: auto; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  li div { display: flex; gap: 6px; justify-content: space-between; }
+  li span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  button { cursor: pointer; }
+</style>
+<p>Select text, press <b>Alt+C</b>. Paste with Ctrl+V.</p>
+<label>Join with
+  <select id="sep">
+    <option value="newline">New line</option>
+    <option value="blank">Blank line</option>
+    </select>
+</label>
+<ol id="list"></ol>
+<div class="row">
+  <button id="copy">Copy all</button>
+  <button id="clear">Clear</button>
+  <span id="status"></span>
+</div>
+<script src="popup.js"></script>
